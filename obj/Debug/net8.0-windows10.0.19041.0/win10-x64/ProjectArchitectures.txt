@@ -1,0 +1,1 @@
+C:\vitor_app\AppHotel\AppHotel\AppHotel.csproj;x64
